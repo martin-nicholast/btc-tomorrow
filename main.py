@@ -1,18 +1,23 @@
 """BTC Tomorrow: The Sharpest One-Line Call — write the one-liner to /output/entry.txt.
 
 The entry is a single sentence of 158 characters (gate: 1-160): an exact
-BTC/USD price call for tomorrow, Dec 12, plus the single catalyst behind it.
+BTC/USD closing-price call for tomorrow, Dec 13, 2026, below $46,000, with
+one catalyst — Fidelity's FBTC flipping from a $130.15M inflow to a $41.23M
+outflow, which kills the spot-ETF bid while $404M of futures liquidations
+cascade. It ends with an invalidation level: wrong above $47,000.
 This program writes exactly that sentence out, so every run produces the
 same text.
 """
 
 from pathlib import Path
 
-LINE = "BTC hits $46,000 tomorrow, Dec 12, as hot 3.7% CPI overwhelms $809M of spot ETF buying, longs sell into thin bids, $51,081-5,081=$46,000 tripping the cluster."
-# 158 characters: inside the 1-160 gate. Level $46,000 is the big
-# leverage-liquidity cluster below spot (CoinGlass) and the key buyer area
-# (Bitfinex Alpha); the catalyst is hot November CPI at 3.7% YoY; the flow
-# is $809M of US spot BTC ETF net inflows over the last three trading days.
+LINE = "BTC closes at $45,840 tomorrow, Dec 13, below $46,000: FBTC swung +$130.15M to -$41.23M, killing the ETF bid; $404M liquidations cascade, wrong above $47,000."
+# 158 characters: inside the 1-160 gate. Facts (11 Dec 2026 reporting):
+# BTC traded near $46,663 on Dec 11 after November CPI printed 3.7% YoY;
+# US spot BTC ETFs flipped to a $41.05M net outflow on Dec 10, led by
+# Fidelity FBTC at -$41.23M after +$130.15M the prior session (a $171.38M
+# swing); BTC futures liquidations reached $404M over 24 hours. The call
+# is $823 (1.76%) below $46,663, under the $46,000 level.
 
 DESTINATION = Path("/output") / "entry.txt"
 

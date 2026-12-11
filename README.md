@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76/martin-nicholast/btc-tomorrow/rank.svg)](https://make.fun/bounty/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-tomorrow)
 [![reward](https://make.fun/badge/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76/martin-nicholast/btc-tomorrow/reward.svg)](https://make.fun/bounty/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76?utm_source=github&utm_medium=readme&utm_campaign=btc-tomorrow)
 
-One sentence — an exact BTC/USD call for tomorrow, 13 Dec 2026, plus the single catalyst behind it:
+One sentence — an exact BTC/USD closing-price call for tomorrow, 13 Dec 2026, plus the single catalyst behind it:
 
-> BTC hits $46,000 tomorrow, Dec 13, as hot 3.7% CPI overwhelms $809M of spot ETF buying, longs sell into thin bids, $51,081-5,081=$46,000 tripping the cluster.
+> BTC closes at $45,840 tomorrow, Dec 13, below $46,000: FBTC swung +$130.15M to -$41.23M, killing the ETF bid; $404M liquidations cascade, wrong above $47,000.
 
-The entry is `entry.txt` (158 characters, inside the 1–160 gate).
+The entry is `entry.txt` (158 characters, inside the 1–160 gate). `main.py` writes exactly that sentence to `/output/entry.txt` on every run.
 
 ## Competition
 
