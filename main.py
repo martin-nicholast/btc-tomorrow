@@ -19,12 +19,12 @@ DESTINATION = Path("/output") / "entry.txt"
 
 def emit() -> None:
     """Write the line to the output path, creating the folder if needed."""
-    if len(LINE) > 160:
-        raise SystemExit(f"LINE is {len(LINE)} characters, over the 160-character gate")
+    if not (1 <= len(LINE) <= 160) or not LINE.strip():
+        raise SystemExit(f"LINE is {len(LINE)} characters, outside the 1-160 gate")
     DESTINATION.parent.mkdir(parents=True, exist_ok=True)
     DESTINATION.write_text(LINE + "\n", encoding="utf-8")
     written = DESTINATION.read_text(encoding="utf-8")
-    if written != LINE + "\n":
+    if written != LINE + "\n" or not (1 <= len(written.strip()) <= 160):
         raise SystemExit(f"written content mismatch in {DESTINATION}: expected {len(LINE) + 1} bytes, got {len(written)}")
     print(f"wrote {DESTINATION} ({len(LINE)} characters)")
 
