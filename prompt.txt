@@ -1,0 +1,54 @@
+Task summary (summarized from the parent's brief; the full brief, the
+winner playbook and the competition terms are the authoritative sources).
+
+Build ONE make.fun one-liner entry — research + build only, do NOT submit
+(the parent handles GitHub + bundle + submit).
+
+Bounty: "BTC Tomorrow: The Sharpest One-Line Call", slug
+u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76, $2 total, 10
+paid places (1st $0.62), entry fee $0, deadline 13 Dec 2026 08:00 WITA
+(2026-12-13T00:00:00Z). At brief time, ~2,748 submissions. Program/v1: a
+program whose output is ONE sentence — an exact BTC/USD price call for
+TOMORROW (13 Dec 2026) plus the single catalyst behind it. Judged pairwise
+by a crypto market strategist brief; weighs first whether the sentence makes
+a complete call (level, day, catalyst), then how concrete the mechanism is,
+conviction, clean reading, and whether the angle is one the rest of the
+field will not have. Blind rounds. Judge does NOT verify whether the price
+prediction is true — structure and sharpness are judged.
+
+Winner pattern (from winner-top3-playbook.md §5b and §10): price-call
+winners use the biggest real flow of the day (actor + exact amount +
+venue) + a 2-step causal chain + arithmetic shown inline, e.g.
+"$56.49-12.25/5=$54.04" (SOL-lowest #1, 78.34%). Duel-test the draft
+against that pattern honestly.
+
+Facts (sourced 11 Dec 2026 ~02:00 WITA, verified by web search during the
+build): BTC ~$47,450–48,150 on 10 Dec evening, down ~6% after hot US CPI
+3.7% YoY for November; erased the rally to $51,081. US spot BTC ETFs:
++$809.3M net inflows over the last 3 trading days, buying into the slide.
+Bitfinex Alpha: BTC expected between ~$44,400 and $50,500 into the 11 Dec
+expiry; $46,000 a key buyer area; CoinGlass: $46,000 and $51,000 are the
+big leverage-liquidity clusters. Direction to call: DOWN (risk-off after
+hot CPI). One catalyst only: hot 3.7% CPI.
+
+Date decision: name Dec 13 in the line ("tomorrow, Dec 13") — the bounty
+closes 13 Dec 08:00 WITA, so Dec 13 is the day the call resolves. "Tomorrow"
+is ambiguous across the multi-day window; Dec 13 was chosen for that reason.
+
+Steps: (1) read the playbook §5b/§10 and the 10 Dec submission pattern;
+(2) verify BTC facts with a web search; (3) draft 3+ candidate one-sentence
+calls, all ≤160 chars, count exactly, pick the strongest and say why the
+others lose; (4) honest duel-test vs the SOL Tomorrow winner pattern;
+(5) build the repo copy at ~/workspace/makefun/btc-tomorrow-20261211/repo/
+with exactly: main.py (Python, embeds the sentence, writes it to
+/output/entry.txt, deterministic, gate check + read-back self-check),
+entry.txt (the sentence), README.md (3 make.fun badges for this slug,
+repo name `btc-tomorrow`, bounty link, reward/deadline in WITA), LICENSE
+(MIT), .makefun/owner.json ({"wallet":
+"EKhNvTmbEC9AienRtjF6UMtHtMCKcykuzTrSzrfYJoBb"}), BUILD_LOG.md (what was
+built, researched BTC facts + sources, why this call, duel verdict),
+prompt.txt (the prompt, summarized); (6) run main.py twice locally and
+verify byte-identical output; (7) get the kit for this slug, build the
+transcript bundle with the session usage, redact personal details, run the
+kit check; (8) write SUBMISSION-PREP.md; (9) do NOT submit, do NOT create
+a GitHub repo.
