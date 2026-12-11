@@ -1,14 +1,14 @@
 """BTC Tomorrow: The Sharpest One-Line Call — write the one-liner to /output/entry.txt.
 
 The entry is a single sentence of 158 characters (gate: 1-160): an exact
-BTC/USD price call for tomorrow, Dec 13, plus the single catalyst behind it.
+BTC/USD price call for tomorrow, Dec 12, plus the single catalyst behind it.
 This program writes exactly that sentence out, so every run produces the
 same text.
 """
 
 from pathlib import Path
 
-LINE = "BTC hits $46,000 tomorrow, Dec 13, as hot 3.7% CPI overwhelms $809M of spot ETF buying, longs sell into thin bids, $51,081-5,081=$46,000 tripping the cluster."
+LINE = "BTC hits $46,000 tomorrow, Dec 12, as hot 3.7% CPI overwhelms $809M of spot ETF buying, longs sell into thin bids, $51,081-5,081=$46,000 tripping the cluster."
 # 158 characters: inside the 1-160 gate. Level $46,000 is the big
 # leverage-liquidity cluster below spot (CoinGlass) and the key buyer area
 # (Bitfinex Alpha); the catalyst is hot November CPI at 3.7% YoY; the flow
