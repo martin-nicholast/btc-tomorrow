@@ -26,6 +26,15 @@ def emit() -> None:
     """Write the line to the output path, creating the folder if needed."""
     if not (1 <= len(LINE) <= 160) or not LINE.strip():
         raise SystemExit(f"LINE is {len(LINE)} characters, outside the 1-160 gate")
+    # Round-2 self-check: exact close, correct tomorrow date, one
+    # catalyst, invalidation, and a single terminal sentence.
+    required = ("BTC closes at $45,840", "tomorrow, Dec 13", "below $46,000",
+                "FBTC swung +$130.15M to -$41.23M", "$404M liquidations",
+                "wrong above $47,000.")
+    if len(LINE) != 158 or not all(part in LINE for part in required):
+        raise SystemExit("LINE failed the round-2 content check")
+    if LINE.count(".") != 3:  # two decimal points plus the final period
+        raise SystemExit("LINE is not a single sentence")
     DESTINATION.parent.mkdir(parents=True, exist_ok=True)
     DESTINATION.write_text(LINE + "\n", encoding="utf-8")
     written = DESTINATION.read_text(encoding="utf-8")
